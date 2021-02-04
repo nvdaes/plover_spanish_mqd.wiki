@@ -6,8 +6,7 @@ plover_console.exe -s plover_plugins install --upgrade plover_spanish_mqd plover
 
 ## Configuration
 
-- 'File' menu, 'configure' dialog
-- 'Machine' tab: 'Stentura (Italian version)', 'Parity E'
-- 'Output' tab: 'Space placement after' 
-- 'System' tab: 'Spanish MQD'
-- 
+- File menu, configure dialog
+- Machine tab: Stentura (Italian version)', Parity E
+- Output tab: Space placement after
+- System tab: Spanish MQD
